@@ -36,7 +36,7 @@
 ## FYI
 * 若要打包的資料夾或檔案，已經放在 ~/Documents 底下，則使用 **ZIP with path** 上層目錄時，不會包含到 ~/Documents 以上的資料夾。
 * 你可以自行修訂變數 **destDir**，控制 **Zip with path** 這項服務要將壓縮好的檔案放到哪個資料夾去。
-* 沒有在 Mojave 以下的版本測過。
+* 沒有在 High Sierra 以下的版本測過。
 * 程式寫得不夠精簡，請多指教。
 
 ## 授權
