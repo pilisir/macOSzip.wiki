@@ -3,14 +3,14 @@
 建立乾淨，且具備上層目錄的壓縮檔
 
 ## 功能
-* 壓縮並排除 **隱藏** 及 **系統** 的檔案，建立乾淨的壓縮檔。例如：.DS_Store, __MACOSX . 
+* 壓縮並排除 .DS_Store 及 __MACOSX 的檔案，建立乾淨的壓縮檔。
 * 壓縮檔案或資料夾的同時，也將包含該檔案或資料夾從 ~/ (*username*) 開始的 **完整上層目錄**，壓縮完畢後，將壓所檔放到 ~/Documents (文件)資料夾下。
 ## 安裝
 有兩個方法可以建立此服務：
 ##### 方法一: 複製然後貼上
 (如果你的 macOS 不是正體中文語系，可能會遇到此方法打包出的檔案有編碼問題，請改用**方法二**的方式建立。)
 1. 下載本專案 zip 檔，並解壓縮。
-2. 將 __*./dest/Library/Services/*__  底下的 ZIP.workflow 及 ZIP with path.workflow 複製到 __*$USER/Library/Services/*__ 資料夾底下.  (若看不到隱藏資料夾，請先用 **[Shift] + [Command] + [.]**  打開。)
+2. 將 __*./dist/Library/Services/*__  底下的 ZIP.workflow 及 ZIP with path.workflow 複製到 __*$USER/Library/Services/*__ 資料夾底下.  (若看不到隱藏資料夾，請先用 **[Shift] + [Command] + [.]**  打開。)
 3. 完成！
 ##### 方法二: 自己建立 Automator 服務
 1. 打開應用程式 **Automator** 。
