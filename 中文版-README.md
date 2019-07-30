@@ -10,7 +10,7 @@
 ##### 方法一: 複製然後貼上
 (如果你的 macOS 不是正體中文語系，可能會遇到此方法打包出的檔案有編碼問題，請改用**方法二**的方式建立。)
 1. 下載本服務的[最新版](https://github.com/pilisir/macOSzip/releases/latest/download/macOSzip.zip)，並解壓縮。
-2. 將 __*./dist/Library/Services/*__  底下的 ZIP.workflow 及 ZIP with path.workflow 複製到 __*$USER/Library/Services/*__ 資料夾底下.  (若看不到隱藏資料夾，請先用 **[Shift] + [Command] + [.]**  打開。)
+2. 將 ZIP.workflow 及 ZIP with path.workflow 複製到你 mac 裡的使用者資料夾 __*$USER/Library/Services/*__ 底下。  (若看不到隱藏資料夾，請先用 **[Shift] + [Command] + [.]**  打開。)
 3. 完成！
 ##### 方法二: 自己建立 Automator 服務
 1. 打開應用程式 **Automator** 。
